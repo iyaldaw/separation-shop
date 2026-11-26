@@ -23,3 +23,5 @@ Persian RTL grocery shop, React + TypeScript + Vite (Gang of Forty, shops/separa
 
 - any, as (except as const), !, @ts-ignore / @ts-expect-error
 - edit files outside this folder; commit node_modules, dist, .env*, .vercel
+
+For a release, follow .claude/skills/release/SKILL.md step by step.
