@@ -4,7 +4,7 @@
 
 ![CI](https://github.com/iyaldaw/separation-shop/actions/workflows/deploy.yml/badge.svg)
 
-- فروشگاه زنده: به‌زودی در `shop.json` (فیلد `liveUrl`)
+- فروشگاه زنده: https://separation-ten.vercel.app
 - نسخه: `1.0.0` — جزئیات در [CHANGELOG.md](./CHANGELOG.md)
 
 ![نمای موبایل](./docs/mobile.png)
